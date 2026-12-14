@@ -66,7 +66,9 @@ http://localhost:5678
 ```
 ---
 كيفية إيقاف تشغيل n8n من على termux لكي لا تستهلك موارد الهاتف عن طريق الاموامر الموجودة في صورة
-![Alt text description](images/CTRL+C.jpg.png)
+<p align="center">
+  <img src="images/CTRL+C.jpg.png" alt="" width="100%">
+</p>
 ولكن هناك خطوتين اخرى وهيا اطفاء Ubuntu و termux عن طريق كتابة exit ثم اضغط على enter الإطفاء Ubuntu تكرر نفس العملية على termux الاطفائه من الخليفية
 من اجل رجوع فقط ادخل الى termux وكتب proot-distro login ubuntu ثم n8n سيتم تشغيل نفس port
 ملاحظة: يجب تنفيذ الأوامر بالترتيب، والتأكد من أنك داخل Ubuntu قبل تنفيذ أوامر تثبيت NVM وNode.js وn8n
